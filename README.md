@@ -2,13 +2,28 @@
 
 **[Download DarkensteinVR-0.1.2.zip](https://github.com/WyldBitLabs/Darkenstein-3D-VR/releases/download/v0.1.2/DarkensteinVR-0.1.2.zip)** · [Release notes](https://github.com/WyldBitLabs/Darkenstein-3D-VR/releases/tag/v0.1.2) · [Deutsche Anleitung](README.de.md)
 
-Look around a corner while keeping your pistol trained on the door. This free, unofficial PC VR mod adds stereo rendering, tracked hands and independent right-hand aiming to [Darkenstein 3D](https://store.steampowered.com/app/2195910/). Menus and videos appear on a virtual screen.
+Keep your pistol trained on the doorway while you turn your head to check the corridor. This free, unofficial OpenXR mod brings [Darkenstein 3D](https://store.steampowered.com/app/2195910/) to PC VR with a separate view for each eye and two independently moving hands.
 
-| Aim with your right hand | Switch to the MP40 | Adjust weapon vibration |
-|:---:|:---:|:---:|
-| [![Pistol and tracked hands](handgun.png)](handgun.png) | [![MP40 pickup and weapon switch hint](mp40.png)](mp40.png) | [![VR Settings with vibration set to 70%](vr-settings.png)](vr-settings.png) |
+## Features
 
-*Single-eye captures from development builds 0.1.1 and 0.1.2 using simulated controller poses. The pistol scene uses extra lighting.*
+### Hands, arms and weapon grips
+
+| M9 · Fingers wrapped around the grip | MP40 · Left hand free to move |
+|:---:|:---:|
+| [![Side view of the M9 with the right index finger on the trigger and the left hand open](handgun.png)](handgun.png) | [![MP40 held in the right hand with the left arm raised independently](mp40-grip.png)](mp40-grip.png) |
+
+*Single-eye captures from build 0.1.1 with simulated controller poses and extra lighting to show the grips.*
+
+- **Both hands stay visible.** Each follows its own controller, even when you're unarmed. With the M9 or MP40 in your right hand, you can still raise, turn and close your left hand independently.
+- **A grip fitted to each weapon.** The M9 and MP40 sit at different offsets in your palm. Your fingers wrap around the grip, your index finger moves when you pull the trigger, and the gun and gripping hand scale together.
+- **Arms that bend with your reach.** The mod uses the game's original arm model. Shoulder and elbow positions follow your head and hands, and the sleeves extend as you reach forward. If a controller loses tracking, that arm drops to your side.
+
+### Aiming, feedback and menus
+
+- **Shots follow the barrel.** Aim independently of your gaze. An optional dot shows where the barrel points. Bring the muzzle up to a wall and the gun and hand pull back together.
+- **A distinct pulse for each shot.** On supported controllers, the M9 gives a longer pulse than the MP40. A burst produces a series of short pulses. Switching weapons or pulling the trigger on an empty magazine produces no vibration.
+- **Controller prompts in context.** The game shows the buttons for dialogue, difficulty choices and closing notes. The menu pointer disappears while you read. A [weapon-switch hint](mp40.png) appears when you pick up a second weapon.
+- **18 VR settings in the pause menu.** Menus and videos appear on a virtual screen. Preview the screen or the game world as you adjust your view. Tune turning, weapon size, aim angle, HUD and [vibration strength](vr-settings.png) without leaving the game.
 
 ## Start playing
 

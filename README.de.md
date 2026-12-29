@@ -2,13 +2,28 @@
 
 **[DarkensteinVR-0.1.2.zip herunterladen](https://github.com/WyldBitLabs/Darkenstein-3D-VR/releases/download/v0.1.2/DarkensteinVR-0.1.2.zip)** · [Versionshinweise](https://github.com/WyldBitLabs/Darkenstein-3D-VR/releases/tag/v0.1.2) · [English guide](README.md)
 
-Du kannst zur Seite schauen und dabei die Tür mit der Pistole im Visier behalten. Diese kostenlose, inoffizielle PC-VR-Mod für [Darkenstein 3D](https://store.steampowered.com/app/2195910/) rendert für jedes Auge ein eigenes Bild. Beide Hände folgen den Controllern. Mit der rechten Hand zielst du unabhängig von deiner Blickrichtung. Menüs und Videos erscheinen auf einer virtuellen Leinwand.
+Halte die Pistole auf die Tür gerichtet und drehe den Kopf, um den Gang im Blick zu behalten. Diese kostenlose, inoffizielle OpenXR-Mod bringt [Darkenstein 3D](https://store.steampowered.com/app/2195910/) in die PC-VR-Brille. Jedes Auge sieht ein eigenes Bild und beide Hände bewegen sich unabhängig voneinander.
 
-| Mit rechts zielen | Zur MP40 wechseln | Vibration einstellen |
-|:---:|:---:|:---:|
-| [![Pistole und Hände](handgun.png)](handgun.png) | [![MP40 mit Hinweis zum Waffenwechsel](mp40.png)](mp40.png) | [![VR Settings mit 70 % Vibration](vr-settings.png)](vr-settings.png) |
+## Features
 
-*Aufnahmen aus einem Auge der Testversionen 0.1.1 und 0.1.2 mit simulierten Controllerpositionen. Die Szene mit der Pistole ist zusätzlich ausgeleuchtet.*
+### Hände, Arme und Waffenhaltung
+
+| M9 · Die Finger umschließen den Griff | MP40 · Die linke Hand bleibt frei |
+|:---:|:---:|
+| [![M9 von der Seite mit rechtem Zeigefinger am Abzug und geöffneter linker Hand](handgun.png)](handgun.png) | [![MP40 in der rechten Hand und unabhängig angehobener linker Arm](mp40-grip.png)](mp40-grip.png) |
+
+*Aufnahmen aus einem Auge der Testversion 0.1.1 mit simulierten Controllerpositionen. Zusätzliches Licht macht die Griffhaltung besser sichtbar.*
+
+- **Beide Hände sind sichtbar.** Jede Hand folgt ihrem eigenen Controller, auch wenn du unbewaffnet bist. Während du rechts die M9 oder die MP40 hältst, kannst du die linke Hand unabhängig heben, drehen und schließen.
+- **Angepasste Griffhaltung.** Für M9 und MP40 ist die Position der Waffe in der rechten Hand einzeln abgestimmt. Die Finger umschließen den Griff und der Zeigefinger bewegt sich beim Abdrücken. Änderst du die Waffengröße, passt sich die Größe der Hand am Griff mit an.
+- **Die Arme bewegen sich mit.** Die Mod nutzt das originale Armmodell des Spiels. Aus der Position von Kopf und Händen berechnet sie, wo Schultern und Ellenbogen sitzen. Beim Ausstrecken folgen die Ärmel der Bewegung. Verliert ein Controller das Tracking, sinkt der betreffende Arm ab.
+
+### Zielen, Vibration und Menüs
+
+- **Schüsse folgen dem Lauf.** Du zielst unabhängig von deiner Blickrichtung. Ein optionaler Zielpunkt zeigt, wohin der Lauf weist. Kommst du mit der Mündung einer Wand zu nahe, weichen Waffe und Hand gemeinsam zurück.
+- **Jeder Schuss hat einen eigenen Impuls.** Auf unterstützten Controllern spürst du bei der M9 einen längeren Impuls als bei der MP40. Bei Dauerfeuer folgen kurze Impulse aufeinander. Bei leerem Magazin und beim Waffenwechsel bleibt die Vibration aus.
+- **Passende Tastenhinweise im Spiel.** Bei Gesprächen, der Wahl des Schwierigkeitsgrads und beim Schließen von Berichten siehst du die jeweilige Controllertaste. Beim Lesen verschwindet der Menüzeiger. Sobald du eine zweite Waffe aufnimmst, erscheint ein [Hinweis zum Waffenwechsel](mp40.png).
+- **18 VR-Einstellungen im Pausenmenü.** Menüs und Videos erscheinen auf einer virtuellen Leinwand. Die Vorschau zeigt dir Änderungen an der Leinwand oder direkt in der Spielszene. Drehung, Waffengröße, Zielwinkel, HUD und [Vibrationsstärke](vr-settings.png) stellst du im Spiel ein.
 
 ## Installation und Start
 
